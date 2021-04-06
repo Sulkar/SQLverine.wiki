@@ -1,6 +1,6 @@
 Je nach selektiertem SQL Befehl werden weitere Befehle als "Buttons" ein- und ausgeblendet:
 
-[[images/wikiSqlBefehle.png|sql befehle]]
+[[/images/wikiSqlBefehle.png|sql befehle]]
 
 | Selektiertes SQL Befehl | Zur Auswahl stehende SQL Befehle|
 | ------------- | ------------- |
